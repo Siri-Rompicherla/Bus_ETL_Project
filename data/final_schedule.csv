@@ -1,0 +1,526 @@
+TripID,ServiceDate,RouteID,BusNumber,City,StopID,StopName,StopSequence,ArrivalTime,DepartureTime,Status,StopSequence_stop,StopDuration,PeakHour,Day,Weekend
+T00001,2025-05-05,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00001,2025-05-05,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00001,2025-05-05,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00001,2025-05-05,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00001,2025-05-05,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00002,2025-05-05,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00002,2025-05-05,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00002,2025-05-05,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00002,2025-05-05,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00002,2025-05-05,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00003,2025-05-05,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00003,2025-05-05,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00003,2025-05-05,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00003,2025-05-05,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,Delayed,4,1.0,Morning Peak,Monday,False
+T00003,2025-05-05,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00004,2025-05-05,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00004,2025-05-05,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00004,2025-05-05,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,Delayed,3,1.0,Morning Peak,Monday,False
+T00004,2025-05-05,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00004,2025-05-05,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00005,2025-05-05,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,Delayed,1,1.0,Evening Peak,Monday,False
+T00005,2025-05-05,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00005,2025-05-05,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,Delayed,3,1.0,Evening Peak,Monday,False
+T00005,2025-05-05,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00005,2025-05-05,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00006,2025-05-05,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00006,2025-05-05,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00006,2025-05-05,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,Delayed,3,1.0,Evening Peak,Monday,False
+T00006,2025-05-05,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00006,2025-05-05,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00007,2025-05-05,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00007,2025-05-05,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00007,2025-05-05,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00007,2025-05-05,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00007,2025-05-05,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00008,2025-05-05,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00008,2025-05-05,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00008,2025-05-05,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00008,2025-05-05,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00008,2025-05-05,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00009,2025-05-05,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00009,2025-05-05,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00009,2025-05-05,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00009,2025-05-05,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00009,2025-05-05,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00010,2025-05-05,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00010,2025-05-05,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00010,2025-05-05,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,Delayed,3,1.0,Morning Peak,Monday,False
+T00010,2025-05-05,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00010,2025-05-05,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00011,2025-05-05,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,Cancelled,1,1.0,Morning Peak,Monday,False
+T00011,2025-05-05,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00011,2025-05-05,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00011,2025-05-05,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00011,2025-05-05,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00012,2025-05-05,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00012,2025-05-05,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00012,2025-05-05,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00012,2025-05-05,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00012,2025-05-05,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00013,2025-05-05,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,Delayed,1,1.0,Evening Peak,Monday,False
+T00013,2025-05-05,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00013,2025-05-05,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00013,2025-05-05,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00013,2025-05-05,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00014,2025-05-05,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00014,2025-05-05,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 18:08:00,2026-07-08 18:09:00,Delayed,2,1.0,Evening Peak,Monday,False
+T00014,2025-05-05,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,Delayed,3,1.0,Evening Peak,Monday,False
+T00014,2025-05-05,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00014,2025-05-05,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00015,2025-05-05,R003,M5,Munich,S006,München Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00015,2025-05-05,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00015,2025-05-05,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00015,2025-05-05,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,Cancelled,4,1.0,Morning Peak,Monday,False
+T00015,2025-05-05,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 06:32:00,2026-07-08 06:33:00,Delayed,5,1.0,Morning Peak,Monday,False
+T00016,2025-05-05,R003,M5,Munich,S006,München Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00016,2025-05-05,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00016,2025-05-05,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00016,2025-05-05,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00016,2025-05-05,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00017,2025-05-05,R003,M5,Munich,S006,München Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00017,2025-05-05,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00017,2025-05-05,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00017,2025-05-05,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00017,2025-05-05,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00018,2025-05-05,R003,M5,Munich,S006,München Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00018,2025-05-05,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00018,2025-05-05,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,Delayed,3,1.0,Morning Peak,Monday,False
+T00018,2025-05-05,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00018,2025-05-05,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00019,2025-05-05,R003,M5,Munich,S006,München Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00019,2025-05-05,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 16:08:00,2026-07-08 16:09:00,Delayed,2,1.0,Evening Peak,Monday,False
+T00019,2025-05-05,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,Delayed,3,1.0,Evening Peak,Monday,False
+T00019,2025-05-05,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,Delayed,4,1.0,Evening Peak,Monday,False
+T00019,2025-05-05,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00020,2025-05-05,R003,M5,Munich,S006,München Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00020,2025-05-05,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00020,2025-05-05,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,Delayed,3,1.0,Evening Peak,Monday,False
+T00020,2025-05-05,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,Delayed,4,1.0,Evening Peak,Monday,False
+T00020,2025-05-05,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00021,2025-05-05,R003,M5,Munich,S006,München Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00021,2025-05-05,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00021,2025-05-05,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00021,2025-05-05,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00021,2025-05-05,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00022,2025-05-05,R004,M8,Munich,S006,München Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00022,2025-05-05,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00022,2025-05-05,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00022,2025-05-05,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00022,2025-05-05,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00023,2025-05-05,R004,M8,Munich,S006,München Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,Delayed,1,1.0,Morning Peak,Monday,False
+T00023,2025-05-05,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00023,2025-05-05,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00023,2025-05-05,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00023,2025-05-05,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00024,2025-05-05,R004,M8,Munich,S006,München Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00024,2025-05-05,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 08:08:00,2026-07-08 08:09:00,Delayed,2,1.0,Morning Peak,Monday,False
+T00024,2025-05-05,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00024,2025-05-05,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,Delayed,4,1.0,Morning Peak,Monday,False
+T00024,2025-05-05,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00025,2025-05-05,R004,M8,Munich,S006,München Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00025,2025-05-05,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00025,2025-05-05,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00025,2025-05-05,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00025,2025-05-05,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00026,2025-05-05,R004,M8,Munich,S006,München Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00026,2025-05-05,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00026,2025-05-05,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00026,2025-05-05,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00026,2025-05-05,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00027,2025-05-05,R004,M8,Munich,S006,München Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00027,2025-05-05,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00027,2025-05-05,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00027,2025-05-05,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00027,2025-05-05,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00028,2025-05-05,R004,M8,Munich,S006,München Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,Delayed,1,1.0,Evening Peak,Monday,False
+T00028,2025-05-05,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00028,2025-05-05,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00028,2025-05-05,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00028,2025-05-05,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00029,2025-05-05,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00029,2025-05-05,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00029,2025-05-05,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 06:16:00,2026-07-08 06:17:00,Delayed,3,1.0,Morning Peak,Monday,False
+T00029,2025-05-05,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 06:24:00,2026-07-08 06:25:00,Cancelled,4,1.0,Morning Peak,Monday,False
+T00029,2025-05-05,R005,H2,Hamburg,S015,Altona,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00030,2025-05-05,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00030,2025-05-05,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00030,2025-05-05,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00030,2025-05-05,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00030,2025-05-05,R005,H2,Hamburg,S015,Altona,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00031,2025-05-05,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,Delayed,1,1.0,Morning Peak,Monday,False
+T00031,2025-05-05,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00031,2025-05-05,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00031,2025-05-05,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 08:24:00,2026-07-08 08:25:00,Delayed,4,1.0,Morning Peak,Monday,False
+T00031,2025-05-05,R005,H2,Hamburg,S015,Altona,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Monday,False
+T00032,2025-05-05,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Monday,False
+T00032,2025-05-05,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Monday,False
+T00032,2025-05-05,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Monday,False
+T00032,2025-05-05,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Monday,False
+T00032,2025-05-05,R005,H2,Hamburg,S015,Altona,5,2026-07-08 09:32:00,2026-07-08 09:33:00,Delayed,5,1.0,Morning Peak,Monday,False
+T00033,2025-05-05,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,Delayed,1,1.0,Evening Peak,Monday,False
+T00033,2025-05-05,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00033,2025-05-05,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00033,2025-05-05,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00033,2025-05-05,R005,H2,Hamburg,S015,Altona,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00034,2025-05-05,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Monday,False
+T00034,2025-05-05,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Monday,False
+T00034,2025-05-05,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Monday,False
+T00034,2025-05-05,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Monday,False
+T00034,2025-05-05,R005,H2,Hamburg,S015,Altona,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Monday,False
+T00035,2025-05-05,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,Delayed,1,1.0,Evening Peak,Monday,False
+T00035,2025-05-05,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 18:08:00,2026-07-08 18:09:00,Cancelled,2,1.0,Evening Peak,Monday,False
+T00035,2025-05-05,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 18:16:00,2026-07-08 18:17:00,Delayed,3,1.0,Evening Peak,Monday,False
+T00035,2025-05-05,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 18:24:00,2026-07-08 18:25:00,Delayed,4,1.0,Evening Peak,Monday,False
+T00035,2025-05-05,R005,H2,Hamburg,S015,Altona,5,2026-07-08 18:32:00,2026-07-08 18:33:00,Delayed,5,1.0,Evening Peak,Monday,False
+T00036,2025-05-06,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00036,2025-05-06,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00036,2025-05-06,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00036,2025-05-06,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00036,2025-05-06,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00037,2025-05-06,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00037,2025-05-06,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00037,2025-05-06,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00037,2025-05-06,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00037,2025-05-06,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 07:32:00,2026-07-08 07:33:00,Delayed,5,1.0,Morning Peak,Tuesday,False
+T00038,2025-05-06,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00038,2025-05-06,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 08:08:00,2026-07-08 08:09:00,Delayed,2,1.0,Morning Peak,Tuesday,False
+T00038,2025-05-06,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,Cancelled,3,1.0,Morning Peak,Tuesday,False
+T00038,2025-05-06,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,Delayed,4,1.0,Morning Peak,Tuesday,False
+T00038,2025-05-06,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00039,2025-05-06,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00039,2025-05-06,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00039,2025-05-06,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00039,2025-05-06,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00039,2025-05-06,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00040,2025-05-06,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,Delayed,1,1.0,Evening Peak,Tuesday,False
+T00040,2025-05-06,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 16:08:00,2026-07-08 16:09:00,Delayed,2,1.0,Evening Peak,Tuesday,False
+T00040,2025-05-06,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00040,2025-05-06,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00040,2025-05-06,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00041,2025-05-06,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00041,2025-05-06,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00041,2025-05-06,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,Delayed,3,1.0,Evening Peak,Tuesday,False
+T00041,2025-05-06,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00041,2025-05-06,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00042,2025-05-06,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00042,2025-05-06,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00042,2025-05-06,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00042,2025-05-06,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00042,2025-05-06,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 18:32:00,2026-07-08 18:33:00,Delayed,5,1.0,Evening Peak,Tuesday,False
+T00043,2025-05-06,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,Delayed,1,1.0,Morning Peak,Tuesday,False
+T00043,2025-05-06,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00043,2025-05-06,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00043,2025-05-06,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,Delayed,4,1.0,Morning Peak,Tuesday,False
+T00043,2025-05-06,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00044,2025-05-06,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00044,2025-05-06,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00044,2025-05-06,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00044,2025-05-06,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,Delayed,4,1.0,Morning Peak,Tuesday,False
+T00044,2025-05-06,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 07:32:00,2026-07-08 07:33:00,Delayed,5,1.0,Morning Peak,Tuesday,False
+T00045,2025-05-06,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00045,2025-05-06,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 08:08:00,2026-07-08 08:09:00,Delayed,2,1.0,Morning Peak,Tuesday,False
+T00045,2025-05-06,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,Cancelled,3,1.0,Morning Peak,Tuesday,False
+T00045,2025-05-06,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00045,2025-05-06,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00046,2025-05-06,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00046,2025-05-06,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00046,2025-05-06,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00046,2025-05-06,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,Delayed,4,1.0,Morning Peak,Tuesday,False
+T00046,2025-05-06,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00047,2025-05-06,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00047,2025-05-06,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 16:08:00,2026-07-08 16:09:00,Delayed,2,1.0,Evening Peak,Tuesday,False
+T00047,2025-05-06,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00047,2025-05-06,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,Delayed,4,1.0,Evening Peak,Tuesday,False
+T00047,2025-05-06,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 16:32:00,2026-07-08 16:33:00,Delayed,5,1.0,Evening Peak,Tuesday,False
+T00048,2025-05-06,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00048,2025-05-06,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00048,2025-05-06,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00048,2025-05-06,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00048,2025-05-06,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00049,2025-05-06,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00049,2025-05-06,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00049,2025-05-06,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00049,2025-05-06,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,Delayed,4,1.0,Evening Peak,Tuesday,False
+T00049,2025-05-06,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00050,2025-05-06,R003,M5,Munich,S006,München Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00050,2025-05-06,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00050,2025-05-06,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,Delayed,3,1.0,Morning Peak,Tuesday,False
+T00050,2025-05-06,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00050,2025-05-06,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 06:32:00,2026-07-08 06:33:00,Delayed,5,1.0,Morning Peak,Tuesday,False
+T00051,2025-05-06,R003,M5,Munich,S006,München Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00051,2025-05-06,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00051,2025-05-06,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00051,2025-05-06,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00051,2025-05-06,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00052,2025-05-06,R003,M5,Munich,S006,München Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00052,2025-05-06,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00052,2025-05-06,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00052,2025-05-06,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00052,2025-05-06,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00053,2025-05-06,R003,M5,Munich,S006,München Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00053,2025-05-06,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00053,2025-05-06,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00053,2025-05-06,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00053,2025-05-06,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00054,2025-05-06,R003,M5,Munich,S006,München Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00054,2025-05-06,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00054,2025-05-06,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00054,2025-05-06,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00054,2025-05-06,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00055,2025-05-06,R003,M5,Munich,S006,München Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00055,2025-05-06,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00055,2025-05-06,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00055,2025-05-06,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00055,2025-05-06,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 17:32:00,2026-07-08 17:33:00,Delayed,5,1.0,Evening Peak,Tuesday,False
+T00056,2025-05-06,R003,M5,Munich,S006,München Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00056,2025-05-06,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00056,2025-05-06,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00056,2025-05-06,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00056,2025-05-06,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00057,2025-05-06,R004,M8,Munich,S006,München Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00057,2025-05-06,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00057,2025-05-06,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00057,2025-05-06,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,Delayed,4,1.0,Morning Peak,Tuesday,False
+T00057,2025-05-06,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00058,2025-05-06,R004,M8,Munich,S006,München Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,Delayed,1,1.0,Morning Peak,Tuesday,False
+T00058,2025-05-06,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 07:08:00,2026-07-08 07:09:00,Delayed,2,1.0,Morning Peak,Tuesday,False
+T00058,2025-05-06,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00058,2025-05-06,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00058,2025-05-06,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 07:32:00,2026-07-08 07:33:00,Delayed,5,1.0,Morning Peak,Tuesday,False
+T00059,2025-05-06,R004,M8,Munich,S006,München Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,Delayed,1,1.0,Morning Peak,Tuesday,False
+T00059,2025-05-06,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00059,2025-05-06,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00059,2025-05-06,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00059,2025-05-06,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00060,2025-05-06,R004,M8,Munich,S006,München Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00060,2025-05-06,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00060,2025-05-06,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00060,2025-05-06,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00060,2025-05-06,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 09:32:00,2026-07-08 09:33:00,Delayed,5,1.0,Morning Peak,Tuesday,False
+T00061,2025-05-06,R004,M8,Munich,S006,München Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00061,2025-05-06,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00061,2025-05-06,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00061,2025-05-06,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00061,2025-05-06,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 16:32:00,2026-07-08 16:33:00,Delayed,5,1.0,Evening Peak,Tuesday,False
+T00062,2025-05-06,R004,M8,Munich,S006,München Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,Delayed,1,1.0,Evening Peak,Tuesday,False
+T00062,2025-05-06,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00062,2025-05-06,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,Delayed,3,1.0,Evening Peak,Tuesday,False
+T00062,2025-05-06,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00062,2025-05-06,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00063,2025-05-06,R004,M8,Munich,S006,München Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,Cancelled,1,1.0,Evening Peak,Tuesday,False
+T00063,2025-05-06,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 18:08:00,2026-07-08 18:09:00,Delayed,2,1.0,Evening Peak,Tuesday,False
+T00063,2025-05-06,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00063,2025-05-06,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00063,2025-05-06,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00064,2025-05-06,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00064,2025-05-06,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00064,2025-05-06,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00064,2025-05-06,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00064,2025-05-06,R005,H2,Hamburg,S015,Altona,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00065,2025-05-06,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00065,2025-05-06,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00065,2025-05-06,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00065,2025-05-06,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00065,2025-05-06,R005,H2,Hamburg,S015,Altona,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00066,2025-05-06,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00066,2025-05-06,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00066,2025-05-06,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 08:16:00,2026-07-08 08:17:00,Cancelled,3,1.0,Morning Peak,Tuesday,False
+T00066,2025-05-06,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00066,2025-05-06,R005,H2,Hamburg,S015,Altona,5,2026-07-08 08:32:00,2026-07-08 08:33:00,Delayed,5,1.0,Morning Peak,Tuesday,False
+T00067,2025-05-06,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Tuesday,False
+T00067,2025-05-06,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Tuesday,False
+T00067,2025-05-06,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Tuesday,False
+T00067,2025-05-06,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Tuesday,False
+T00067,2025-05-06,R005,H2,Hamburg,S015,Altona,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Tuesday,False
+T00068,2025-05-06,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00068,2025-05-06,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00068,2025-05-06,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 16:16:00,2026-07-08 16:17:00,Delayed,3,1.0,Evening Peak,Tuesday,False
+T00068,2025-05-06,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 16:24:00,2026-07-08 16:25:00,Delayed,4,1.0,Evening Peak,Tuesday,False
+T00068,2025-05-06,R005,H2,Hamburg,S015,Altona,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00069,2025-05-06,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00069,2025-05-06,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 17:08:00,2026-07-08 17:09:00,Delayed,2,1.0,Evening Peak,Tuesday,False
+T00069,2025-05-06,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00069,2025-05-06,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00069,2025-05-06,R005,H2,Hamburg,S015,Altona,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Tuesday,False
+T00070,2025-05-06,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Tuesday,False
+T00070,2025-05-06,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Tuesday,False
+T00070,2025-05-06,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Tuesday,False
+T00070,2025-05-06,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Tuesday,False
+T00070,2025-05-06,R005,H2,Hamburg,S015,Altona,5,2026-07-08 18:32:00,2026-07-08 18:33:00,Delayed,5,1.0,Evening Peak,Tuesday,False
+T00071,2025-05-07,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00071,2025-05-07,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 06:08:00,2026-07-08 06:09:00,Delayed,2,1.0,Morning Peak,Wednesday,False
+T00071,2025-05-07,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00071,2025-05-07,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,Delayed,4,1.0,Morning Peak,Wednesday,False
+T00071,2025-05-07,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00072,2025-05-07,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,Delayed,1,1.0,Morning Peak,Wednesday,False
+T00072,2025-05-07,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00072,2025-05-07,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00072,2025-05-07,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00072,2025-05-07,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 07:32:00,2026-07-08 07:33:00,Delayed,5,1.0,Morning Peak,Wednesday,False
+T00073,2025-05-07,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00073,2025-05-07,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00073,2025-05-07,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00073,2025-05-07,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00073,2025-05-07,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00074,2025-05-07,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00074,2025-05-07,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00074,2025-05-07,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00074,2025-05-07,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00074,2025-05-07,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00075,2025-05-07,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00075,2025-05-07,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00075,2025-05-07,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00075,2025-05-07,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00075,2025-05-07,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
+T00076,2025-05-07,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00076,2025-05-07,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00076,2025-05-07,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00076,2025-05-07,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00076,2025-05-07,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
+T00077,2025-05-07,R001,B10,Berlin,S001,Berlin Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00077,2025-05-07,R001,B10,Berlin,S002,Brandenburg Gate,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00077,2025-05-07,R001,B10,Berlin,S003,Potsdamer Platz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,Delayed,3,1.0,Evening Peak,Wednesday,False
+T00077,2025-05-07,R001,B10,Berlin,S004,Alexanderplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00077,2025-05-07,R001,B10,Berlin,S005,Ostbahnhof,5,2026-07-08 18:32:00,2026-07-08 18:33:00,Delayed,5,1.0,Evening Peak,Wednesday,False
+T00078,2025-05-07,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00078,2025-05-07,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00078,2025-05-07,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,Delayed,3,1.0,Morning Peak,Wednesday,False
+T00078,2025-05-07,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00078,2025-05-07,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00079,2025-05-07,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00079,2025-05-07,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 07:08:00,2026-07-08 07:09:00,Cancelled,2,1.0,Morning Peak,Wednesday,False
+T00079,2025-05-07,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00079,2025-05-07,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,Delayed,4,1.0,Morning Peak,Wednesday,False
+T00079,2025-05-07,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00080,2025-05-07,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00080,2025-05-07,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00080,2025-05-07,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00080,2025-05-07,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00080,2025-05-07,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00081,2025-05-07,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00081,2025-05-07,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00081,2025-05-07,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00081,2025-05-07,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00081,2025-05-07,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00082,2025-05-07,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,Delayed,1,1.0,Evening Peak,Wednesday,False
+T00082,2025-05-07,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 16:08:00,2026-07-08 16:09:00,Delayed,2,1.0,Evening Peak,Wednesday,False
+T00082,2025-05-07,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00082,2025-05-07,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00082,2025-05-07,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
+T00083,2025-05-07,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00083,2025-05-07,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00083,2025-05-07,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00083,2025-05-07,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00083,2025-05-07,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
+T00084,2025-05-07,R002,B20,Berlin,S001,Berlin Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,Delayed,1,1.0,Evening Peak,Wednesday,False
+T00084,2025-05-07,R002,B20,Berlin,S002,Brandenburg Gate,2,2026-07-08 18:08:00,2026-07-08 18:09:00,Delayed,2,1.0,Evening Peak,Wednesday,False
+T00084,2025-05-07,R002,B20,Berlin,S003,Potsdamer Platz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00084,2025-05-07,R002,B20,Berlin,S004,Alexanderplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00084,2025-05-07,R002,B20,Berlin,S005,Ostbahnhof,5,2026-07-08 18:32:00,2026-07-08 18:33:00,Delayed,5,1.0,Evening Peak,Wednesday,False
+T00085,2025-05-07,R003,M5,Munich,S006,München Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00085,2025-05-07,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00085,2025-05-07,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00085,2025-05-07,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00085,2025-05-07,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00086,2025-05-07,R003,M5,Munich,S006,München Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00086,2025-05-07,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00086,2025-05-07,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00086,2025-05-07,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00086,2025-05-07,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00087,2025-05-07,R003,M5,Munich,S006,München Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00087,2025-05-07,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00087,2025-05-07,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00087,2025-05-07,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00087,2025-05-07,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00088,2025-05-07,R003,M5,Munich,S006,München Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00088,2025-05-07,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00088,2025-05-07,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00088,2025-05-07,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00088,2025-05-07,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00089,2025-05-07,R003,M5,Munich,S006,München Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00089,2025-05-07,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 16:08:00,2026-07-08 16:09:00,Delayed,2,1.0,Evening Peak,Wednesday,False
+T00089,2025-05-07,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00089,2025-05-07,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00089,2025-05-07,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 16:32:00,2026-07-08 16:33:00,Cancelled,5,1.0,Evening Peak,Wednesday,False
+T00090,2025-05-07,R003,M5,Munich,S006,München Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00090,2025-05-07,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00090,2025-05-07,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00090,2025-05-07,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00090,2025-05-07,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 17:32:00,2026-07-08 17:33:00,Delayed,5,1.0,Evening Peak,Wednesday,False
+T00091,2025-05-07,R003,M5,Munich,S006,München Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,Delayed,1,1.0,Evening Peak,Wednesday,False
+T00091,2025-05-07,R003,M5,Munich,S007,Karlsplatz,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00091,2025-05-07,R003,M5,Munich,S008,Marienplatz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00091,2025-05-07,R003,M5,Munich,S009,Odeonsplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,Delayed,4,1.0,Evening Peak,Wednesday,False
+T00091,2025-05-07,R003,M5,Munich,S010,Ostbahnhof München,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
+T00092,2025-05-07,R004,M8,Munich,S006,München Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00092,2025-05-07,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00092,2025-05-07,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 06:16:00,2026-07-08 06:17:00,Delayed,3,1.0,Morning Peak,Wednesday,False
+T00092,2025-05-07,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 06:24:00,2026-07-08 06:25:00,Delayed,4,1.0,Morning Peak,Wednesday,False
+T00092,2025-05-07,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 06:32:00,2026-07-08 06:33:00,Delayed,5,1.0,Morning Peak,Wednesday,False
+T00093,2025-05-07,R004,M8,Munich,S006,München Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00093,2025-05-07,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 07:08:00,2026-07-08 07:09:00,Delayed,2,1.0,Morning Peak,Wednesday,False
+T00093,2025-05-07,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00093,2025-05-07,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00093,2025-05-07,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00094,2025-05-07,R004,M8,Munich,S006,München Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00094,2025-05-07,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00094,2025-05-07,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00094,2025-05-07,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00094,2025-05-07,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 08:32:00,2026-07-08 08:33:00,Delayed,5,1.0,Morning Peak,Wednesday,False
+T00095,2025-05-07,R004,M8,Munich,S006,München Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00095,2025-05-07,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00095,2025-05-07,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00095,2025-05-07,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00095,2025-05-07,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00096,2025-05-07,R004,M8,Munich,S006,München Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00096,2025-05-07,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00096,2025-05-07,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00096,2025-05-07,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00096,2025-05-07,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 16:32:00,2026-07-08 16:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
+T00097,2025-05-07,R004,M8,Munich,S006,München Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00097,2025-05-07,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 17:08:00,2026-07-08 17:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00097,2025-05-07,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 17:16:00,2026-07-08 17:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00097,2025-05-07,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00097,2025-05-07,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
+T00098,2025-05-07,R004,M8,Munich,S006,München Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00098,2025-05-07,R004,M8,Munich,S007,Karlsplatz,2,2026-07-08 18:08:00,2026-07-08 18:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00098,2025-05-07,R004,M8,Munich,S008,Marienplatz,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00098,2025-05-07,R004,M8,Munich,S009,Odeonsplatz,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00098,2025-05-07,R004,M8,Munich,S010,Ostbahnhof München,5,2026-07-08 18:32:00,2026-07-08 18:33:00,Delayed,5,1.0,Evening Peak,Wednesday,False
+T00099,2025-05-07,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 06:00:00,2026-07-08 06:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00099,2025-05-07,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 06:08:00,2026-07-08 06:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00099,2025-05-07,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 06:16:00,2026-07-08 06:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00099,2025-05-07,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 06:24:00,2026-07-08 06:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00099,2025-05-07,R005,H2,Hamburg,S015,Altona,5,2026-07-08 06:32:00,2026-07-08 06:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00100,2025-05-07,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 07:00:00,2026-07-08 07:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00100,2025-05-07,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 07:08:00,2026-07-08 07:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00100,2025-05-07,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 07:16:00,2026-07-08 07:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00100,2025-05-07,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 07:24:00,2026-07-08 07:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00100,2025-05-07,R005,H2,Hamburg,S015,Altona,5,2026-07-08 07:32:00,2026-07-08 07:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00101,2025-05-07,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 08:00:00,2026-07-08 08:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00101,2025-05-07,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 08:08:00,2026-07-08 08:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00101,2025-05-07,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 08:16:00,2026-07-08 08:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00101,2025-05-07,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 08:24:00,2026-07-08 08:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00101,2025-05-07,R005,H2,Hamburg,S015,Altona,5,2026-07-08 08:32:00,2026-07-08 08:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00102,2025-05-07,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 09:00:00,2026-07-08 09:01:00,On Time,1,1.0,Morning Peak,Wednesday,False
+T00102,2025-05-07,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 09:08:00,2026-07-08 09:09:00,On Time,2,1.0,Morning Peak,Wednesday,False
+T00102,2025-05-07,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 09:16:00,2026-07-08 09:17:00,On Time,3,1.0,Morning Peak,Wednesday,False
+T00102,2025-05-07,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 09:24:00,2026-07-08 09:25:00,On Time,4,1.0,Morning Peak,Wednesday,False
+T00102,2025-05-07,R005,H2,Hamburg,S015,Altona,5,2026-07-08 09:32:00,2026-07-08 09:33:00,On Time,5,1.0,Morning Peak,Wednesday,False
+T00103,2025-05-07,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 16:00:00,2026-07-08 16:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00103,2025-05-07,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 16:08:00,2026-07-08 16:09:00,On Time,2,1.0,Evening Peak,Wednesday,False
+T00103,2025-05-07,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 16:16:00,2026-07-08 16:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00103,2025-05-07,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 16:24:00,2026-07-08 16:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00103,2025-05-07,R005,H2,Hamburg,S015,Altona,5,2026-07-08 16:32:00,2026-07-08 16:33:00,Delayed,5,1.0,Evening Peak,Wednesday,False
+T00104,2025-05-07,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 17:00:00,2026-07-08 17:01:00,On Time,1,1.0,Evening Peak,Wednesday,False
+T00104,2025-05-07,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 17:08:00,2026-07-08 17:09:00,Delayed,2,1.0,Evening Peak,Wednesday,False
+T00104,2025-05-07,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 17:16:00,2026-07-08 17:17:00,Delayed,3,1.0,Evening Peak,Wednesday,False
+T00104,2025-05-07,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 17:24:00,2026-07-08 17:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00104,2025-05-07,R005,H2,Hamburg,S015,Altona,5,2026-07-08 17:32:00,2026-07-08 17:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
+T00105,2025-05-07,R005,H2,Hamburg,S011,Hamburg Hbf,1,2026-07-08 18:00:00,2026-07-08 18:01:00,Delayed,1,1.0,Evening Peak,Wednesday,False
+T00105,2025-05-07,R005,H2,Hamburg,S012,Jungfernstieg,2,2026-07-08 18:08:00,2026-07-08 18:09:00,Delayed,2,1.0,Evening Peak,Wednesday,False
+T00105,2025-05-07,R005,H2,Hamburg,S013,Rathaus,3,2026-07-08 18:16:00,2026-07-08 18:17:00,On Time,3,1.0,Evening Peak,Wednesday,False
+T00105,2025-05-07,R005,H2,Hamburg,S014,Landungsbrücken,4,2026-07-08 18:24:00,2026-07-08 18:25:00,On Time,4,1.0,Evening Peak,Wednesday,False
+T00105,2025-05-07,R005,H2,Hamburg,S015,Altona,5,2026-07-08 18:32:00,2026-07-08 18:33:00,On Time,5,1.0,Evening Peak,Wednesday,False
